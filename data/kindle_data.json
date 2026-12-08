@@ -33,6 +33,22 @@
     },
     "titles_read": [
       {
+        "asin": "BKURTRIJFSYHYRHCZ2VLUJXO3RE4Q3PT",
+        "read_event_id": "5d1a7ba1-571a-43da-bf34-83fd8caf701a",
+        "date_read": "2026-12-05T01:15:21-08:00",
+        "content_type": "PDOC",
+        "source_origin": "KINDLE",
+        "book_uri": "UNKNOWN"
+      },
+      {
+        "asin": "CRKQRLCSMUZQHCONFTCOIZKF3AEGXMQK",
+        "read_event_id": "c8cc904f-d2ef-4866-a59f-03db6545102b",
+        "date_read": "2026-11-22T05:47:33-08:00",
+        "content_type": "PDOC",
+        "source_origin": "KINDLE",
+        "book_uri": "UNKNOWN"
+      },
+      {
         "asin": "Y6N52IF2NRBMF37WON3UKB327SFEKYKM",
         "read_event_id": "2ce83d98-1ea7-4743-81f9-b53aaaa4783b",
         "date_read": "2026-11-18T23:10:10-08:00",
@@ -57,17 +73,17 @@
         "book_uri": "UNKNOWN"
       },
       {
-        "asin": "RCOXFHZWOVXH2PMYBDYESAQPAS7ROJK3",
-        "read_event_id": "96d7d6ad-d4f9-4e61-93fb-21243d7efb40",
-        "date_read": "2026-11-02T23:25:47-08:00",
+        "asin": "4CZNDYWBL3LWZPQET5OVWP7PAMRRNPNM",
+        "read_event_id": "e73ee7fa-adaf-42ec-a24e-d4a1cfe7d281",
+        "date_read": "2026-11-02T19:21:18-08:00",
         "content_type": "PDOC",
         "source_origin": "KINDLE",
         "book_uri": "UNKNOWN"
       },
       {
-        "asin": "4CZNDYWBL3LWZPQET5OVWP7PAMRRNPNM",
-        "read_event_id": "e73ee7fa-adaf-42ec-a24e-d4a1cfe7d281",
-        "date_read": "2026-11-02T19:21:18-08:00",
+        "asin": "RCOXFHZWOVXH2PMYBDYESAQPAS7ROJK3",
+        "read_event_id": "96d7d6ad-d4f9-4e61-93fb-21243d7efb40",
+        "date_read": "2026-11-02T23:25:47-08:00",
         "content_type": "PDOC",
         "source_origin": "KINDLE",
         "book_uri": "UNKNOWN"
@@ -422,7 +438,7 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 25,
+    "daysLeftInCurrentChallenge": 23,
     "totalAvailableAchievements": 15,
     "totalEarnedAchievements": 3,
     "achievementsDisplayAttributes": [
